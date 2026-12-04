@@ -1,9 +1,0 @@
-
-node_modules/
-.env
-state.json
-*.log
-appstate.json
-appstate*.json
-cookies*.json
-session*.json
